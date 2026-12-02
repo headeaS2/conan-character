@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>명탐정 코난: 운명의 캐릭터 찾기</title>
+  <script>
+    const links = [
+      "https://namu.wiki/w/%ED%95%91%EA%B0%80(%EB%AA%85%ED%83%90%EC%A0%95%20%EC%BD%94%EB%82%9C)",
+      "https://namu.wiki/w/%EC%82%AC%ED%86%A0%20%EB%AF%B8%EC%99%80%EC%BD%94",
+      "https://namu.wiki/w/%ED%83%80%EC%B9%B4%EA%B8%B0%20%EC%99%80%ED%83%80%EB%A3%A8(%EB%AA%85%ED%83%90%EC%A0%95%20%EC%BD%94%EB%82%9C)"
+      // ... 100개까지 쉼표로 이어서 추가
+    ];
+
+    const pick = links[Math.floor(Math.random() * links.length)];
+    location.replace(pick);
+  </script>
+</head>
+<body>
+  <p>운명의 캐릭터를 찾는 중...</p>
+</body>
+</html>
